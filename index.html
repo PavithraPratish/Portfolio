@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavithra P | Creative Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Outfit',sans-serif;
+}
+
+body{
+    background:#0f0f1b;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Floating Background Blobs */
+.blob{
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:linear-gradient(45deg,#ff00cc,#3333ff);
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:0.6;
+    animation:move 15s infinite alternate;
+}
+
+.blob2{
+    top:300px;
+    right:-150px;
+    background:linear-gradient(45deg,#00f2fe,#4facfe);
+    animation-delay:5s;
+}
+
+@keyframes move{
+    0%{transform:translate(0,0);}
+    100%{transform:translate(100px,-100px);}
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 8%;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+}
+
+nav h2{
+    font-weight:700;
+    color:#ff00cc;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ff00cc;
+}
+
+/* Hero */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 8%;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin-bottom:15px;
+}
+
+.hero-text span{
+    color:#ff00cc;
+}
+
+.hero-text h2{
+    font-weight:400;
+    margin-bottom:20px;
+    color:#00f2fe;
+}
+
+.hero-text p{
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.profile-img{
+    width:320px;
+    border-radius:20px;
+}
+
+
+.profile-img:hover{
+    transform:scale(1.05);
+}
+
+.btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(45deg,#ff00cc,#3333ff);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Sections */
+section{
+    padding:60px 8%;
+}
+
+h2.section-title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:50px;
+    color:#ff00cc;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    width:260px;
+    padding:30px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:rgba(255,255,255,0.15);
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact-info{
+    margin-top:20px;
+}
+
+.contact-info p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.contact-info a{
+    color:#00f2fe;
+    text-decoration:none;
+}
+
+.contact-info a:hover{
+    color:#ff00cc;
+}
+
+.social-links{
+    margin-top:20px;
+}
+
+.social-links a{
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:600;
+    color:#ff00cc;
+}
+
+.social-links a:hover{
+    color:#00f2fe;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:120px;
+        gap:40px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="blob"></div>
+<div class="blob blob2"></div>
+
+<nav>
+    <h2>Pavithra</h2>
+    <ul>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>Pavithra</span></h1>
+        <h2 id="typing"></h2>
+        <p>Creative UI/UX Designer & Front-End Developer building beautiful and intelligent digital products.</p>
+        <button class="btn">Explore Work</button>
+    </div>
+
+    <!-- PROFILE IMAGE -->
+    <img src="pavi.jpeg" alt="Pavithra Profile" class="profile-img">
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="card-container">
+        <div class="card">HTML & CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">Flutter</div>
+        <div class="card">UI/UX Design</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Home Price Prediction</h3>
+            <p>ML regression model for predicting housing prices.</p>
+        </div>
+        <div class="card">
+            <h3>Fruit Ripeness Detection</h3>
+            <p>Deep learning CNN for fruit classification.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <div class="contact-info">
+        <p>Email: 
+            <a href="mailto:pavithrapratish@gmail.com">
+                pavithrapratish@gmail.com
+            </a>
+        </p>
+
+        <p>Phone: 
+            <a href="tel:+919876543210">
+                +91 8792701305
+            </a>
+        </p>
+    </div>
+
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">LinkedIn</a>
+        <a href="https://github.com/your-github-username" target="_blank">GitHub</a>
+    </div>
+</section>
+
+<script>
+const words = ["UI/UX Designer", "Front-End Developer", "AI Engineering Intern"];
+let i=0;
+let j=0;
+let currentWord="";
+let isDeleting=false;
+
+function type(){
+    currentWord = words[i];
+    if(!isDeleting){
+        document.getElementById("typing").textContent = currentWord.slice(0,++j);
+        if(j===currentWord.length){
+            isDeleting=true;
+            setTimeout(type,1000);
+            return;
+        }
+    } else{
+        document.getElementById("typing").textContent = currentWord.slice(0,--j);
+        if(j===0){
+            isDeleting=false;
+            i=(i+1)%words.length;
+        }
+    }
+    setTimeout(type,100);
+}
+type();
+</script>
+
+</body>
+</html>
